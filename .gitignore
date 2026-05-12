@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Claude Code
+.claude/
+
+# Supabase temp
+supabase/.temp/
+
+# Data pipeline scripts (dev only)
+*.py
+*.csv
+*.xlsx
+enrich-cocktails.js
+import-cocktails.js
+import_to_supabase.py
+flavor_generator*.js
+flavor_generator*.py
+flavor_generator*.cjs

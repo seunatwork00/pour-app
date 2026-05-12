@@ -1,8 +1,9 @@
 export default function BottomNav({ screen, navigate }) {
   const items = [
-    { id: 'home', label: 'Discover', icon: '⌂' },
-    { id: 'glossary', label: 'Glossary', icon: '❧' },
-    { id: 'manager', label: 'Bar Manager', icon: '◈' },
+    { id: 'home',       label: 'Discover', icon: '⌂' },
+    { id: 'favourites', label: 'My Bar',   icon: '★' },
+    { id: 'batch',      label: 'Batch',    icon: '◉' },
+    { id: 'glossary',   label: 'Glossary', icon: '❧' },
   ]
 
   return (
